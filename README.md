@@ -1,0 +1,2 @@
+# Suslik-Redemtion
+EPIC WESTERN GAME PLAY AS A SUSLIK CATCHING EVIL EGGS (unfinished)
